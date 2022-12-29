@@ -1,11 +1,11 @@
 ## Welcome to the Bash-Scripts- wiki!
 ### Dockerfile
 
-+FROM python:3.10.1-bullseye
+FROM python:3.10.1-bullseye
 
-*, + or - RUN pip install --upgrade pip\
-	*, + or -&& pip install pandas\
-	*, + or -&& pip install ipython\
+RUN pip install --upgrade pip\
+    && pip install pandas\
+    && pip install ipython\
 
 
 This Dockerfile installs the latest version of pip, and then uses pip to install the pandas and IPython packages.
