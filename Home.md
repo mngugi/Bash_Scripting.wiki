@@ -11,15 +11,15 @@ Once the Docker container is built and run using this Dockerfile, it will have P
 -----
 ### Evaluating_Conditions.sh
 **Code:**
-<p style="color:Red;">`#!/usr/bin/env bash`</p>
-<p style="color:DodgerBlue;">`touch one.txt\`</p>
-    <p> `&& touch Fruits.txt\`</p>
-    <p> `&& touch Meat.txt\`</p>
-    <p>`&& touch Cereals.txt\`</p>
-    <p> `&& touch Vegatables.txt\`</p>
+``<p style="color:Red;">`#!/usr/bin/env bash`</p>``
+``<p style="color:DodgerBlue;">`touch one.txt\`</p>``
+    ``<p> `&& touch Fruits.txt\`</p>``
+    ``<p> `&& touch Meat.txt\`</p>``
+    ``<p>`&& touch Cereals.txt\`</p>``
+    ``<p> `&& touch Vegatables.txt\`</p>``
     
-    `# count files created`
-    `ls *.txt | wc -l`
+    ```# count files created```
+    ```ls *.txt | wc -l```
 
 
 
