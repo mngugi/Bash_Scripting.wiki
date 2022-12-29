@@ -1,17 +1,3 @@
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
- 
-```python
-s = "Python syntax highlighting"
-print s
-```
- 
-```
-No language indicated, so no syntax highlighting. 
-But let's throw in a <b>tag</b>.
-```
 ## Welcome to the Bash-Scripts- wiki!
 ### Dockerfile
 ```bash
@@ -34,16 +20,17 @@ Once the Docker container is built and run using this Dockerfile, it will have P
 -----
 ### Evaluating_Conditions.sh
 **Code:**
-
-<p style="color:Red;">`#!/usr/bin/env bash`</p>
-<p style="color:DodgerBlue;">`touch one.txt\`</p>
-    <p> `&& touch Fruits.txt\`</p>
-    <p> `&& touch Meat.txt\`</p>
-    <p>`&& touch Cereals.txt\`</p>
-    <p> `&& touch Vegatables.txt\`</p>
+```Bash
+#!/usr/bin/env bash
+touch one.txt\
+    && touch Fruits.txt\
+    && touch Meat.txt\
+    && touch Cereals.txt\
+    && touch Vegatables.txt\
     
-    ```# count files created```
-    ```ls *.txt | wc -l```
+    # count files created
+    ls *.txt | wc -l
+```
 
 
 
