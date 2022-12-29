@@ -33,4 +33,4 @@ The wc command counts the number of lines, words, and characters in a file or in
 
 When this script is run, it will create five text files and then output the number `5.`
 
-
+-----
