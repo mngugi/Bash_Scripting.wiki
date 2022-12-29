@@ -12,11 +12,6 @@ Once the Docker container is built and run using this Dockerfile, it will have P
 ### Evaluating_Conditions.sh
 **Code:**
 
-<style>
-body {background-color: powderblue;}
-h1   {color: blue;}
-p    {color: red;}
-</style>
 <p style="color:Red;">`#!/usr/bin/env bash`</p>
 <p style="color:DodgerBlue;">`touch one.txt\`</p>
     <p> `&& touch Fruits.txt\`</p>
