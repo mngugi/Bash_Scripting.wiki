@@ -1,5 +1,11 @@
 ## Welcome to the Bash-Scripts- wiki!
 ### Dockerfile
+
+FROM python:3.10.1-bullseye
+
++RUN pip install --upgrade pip\
+	+&& pip install pandas\
+	+&& pip install ipython
 This Dockerfile installs the latest version of pip, and then uses pip to install the pandas and IPython packages.
 
 The `FROM` directive specifies the base image that the Docker container will use. In this case, it's using the `python:3.10.1-bullseye` image, which is a version of the official Python Docker image that includes Python 3.10.1.
