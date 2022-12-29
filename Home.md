@@ -11,9 +11,9 @@ Once the Docker container is built and run using this Dockerfile, it will have P
 -----
 ### Evaluating_Conditions.sh
 
-<b>`#!/usr/bin/env bash`</b>
-<b>`touch one.txt\`</b>
-    <b>`&& touch Fruits.txt\`</b>
+<p>`#!/usr/bin/env bash`</p>
+<p>`touch one.txt\`</p>
+    <p>`&& touch Fruits.txt\`</p>
     `&& touch Meat.txt\`
     `&& touch Cereals.txt\`
     `&& touch Vegatables.txt\`
