@@ -288,3 +288,24 @@ The script then defines another function called add that takes two arguments and
 The script then calls the add function twice, passing different argument values each time. The first call passes the arguments `102` and `205`, and the second call passes the output of the first call as the arguments.
 
 The output of the add function is captured using command substitution and stored in a variable called output. The script then prints the value of output to the terminal using the echo command.
+
+---
+### standard_in.sh
+**Code:**
+```bash
+#!/usr/bin/bash
+
+read -p 'File: ' FILENAME
+FPATH='readlink -f $FILENAME'
+echo 'Full path: ' $FPATH
+
+```
+This script is written in Bash and is executed using the Bash interpreter located at `/usr/bin/bash`.
+
+The script uses the read builtin command to prompt the user for input and store the input in a variable called `FILENAME`. The `-p` option specifies the prompt to display to the user.
+
+The script then defines a variable called `FPATH` and assigns it the value of the command `readlink -f $FILENAME`. The `readlink` command is used to resolve the specified file's `FILENAME` to its absolute path. The `-f` option tells `readlink` to follow symbolic links until it reaches a file that is not a symbolic link.
+
+The script then prints a message and the value of `FPATH` to the terminal using the `echo` command.
+
+Note that `FPATH` is not being expanded to the absolute path of `FILENAME`. Instead, it is being assigned the string 'readlink -f $FILENAME' as its value. To expand `FPATH` to the absolute path of `FILENAME`, you should use the following assignment: `FPATH=$(readlink -f "$FILENAME").` The `$()` operator is used to run the command inside the parentheses and capture its output.
