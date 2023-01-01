@@ -88,6 +88,7 @@ The script then prints the value of the `FOOD` variable using the echo command. 
 
 ---
 
+## Truncate.sh
 **Code:**
 ```bash
 #!/usr/bin/env bash
@@ -107,6 +108,35 @@ This script is written in Bash and is executed using the Bash interpreter locate
 
 The script prompts the user to enter a number of lines and stores the input in a variable called `LINES`. It then initializes a variable called `COUNT to 1`.
 
-The script enters a loop that will execute until the value of COUNT is greater than `LINES`. On each iteration of the loop, the script writes a line to a file called `file.txt`. The line consists of the value of `COUNT` followed by a random number generated using the RANDOM special variable. The `>> operator` is used to append the output to the file.txt file.
+The script enters a loop that will execute until the value of COUNT is greater than `LINES`. On each iteration of the loop, the script writes a line to a file called `file.txt`. The line consists of the value of `COUNT` followed by a random number generated using the `RANDOM` special variable. The `>> operator` is used to append the output to the file.txt file.
 
 After writing the line to the file, the script increments the value of `COUNT by 1` using the `((COUNT++))` expression. When the value of `COUNT` becomes greater than `LINES`, the loop will exit and the script will terminate.
+
+---
+
+Code:
+```bash
+#!/bin/sh
+
+echo  "what food do you choose?"
+read FOOD
+
+if ["$FOOD" = "Apple"]; then
+    echo "Eat Yogurt with your Apple"
+elif ["$FOOD" = "Milk"]; then
+    echo "Eat cereal with milk"
+else
+    echo "Eat your {$FOOD} by itself"
+    
+fi           
+
+```
+This script is written in the `Bourne shell` and is executed using the interpreter located at `/bin/sh`.
+
+The script prompts the user to enter a food and stores the input in a variable called `FOOD`. It then uses an if statement to check the value of `FOOD`.
+
+If the value of `FOOD is "Apple"`, the script will print a message suggesting the user eat yogurt with their apple. If the value of `FOOD` is `"Milk"`, the script will print a message suggesting the user eat cereal with their milk. If the value of `FOOD` is neither `"Apple"` nor "Milk", the script will print a message suggesting the user eat the food by itself.
+
+The `if` statement uses the `[` command to evaluate the condition in square brackets. The condition should be written as `[ "$FOOD" = "Apple" ]`. The `=` operator is used to test for equality in this case, and the " characters are used to enclose the variables in order to prevent word splitting.
+
+The elif clause is used to specify additional conditions to test, and the else clause is used to specify a default action to take if none of the conditions are met. The `fi` keyword marks the end of the `if` statement.
