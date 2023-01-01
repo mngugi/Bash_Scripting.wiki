@@ -114,7 +114,8 @@ After writing the line to the file, the script increments the value of `COUNT by
 
 ---
 
-Code:
+## control_flow.sh
+**Code:**
 ```bash
 #!/bin/sh
 
@@ -140,3 +141,27 @@ If the value of `FOOD is "Apple"`, the script will print a message suggesting th
 The `if` statement uses the `[` command to evaluate the condition in square brackets. The condition should be written as `[ "$FOOD" = "Apple" ]`. The `=` operator is used to test for equality in this case, and the " characters are used to enclose the variables in order to prevent word splitting.
 
 The elif clause is used to specify additional conditions to test, and the else clause is used to specify a default action to take if none of the conditions are met. The `fi` keyword marks the end of the `if` statement.
+
+---
+
+## control_flow2.sh
+**Code:**
+```bash
+#!/usr/bin/env bash
+declare -a array=("Apple" "Orange" "Pineapple" "Cherry")
+
+for i in "${array[@]}"
+do
+    echo "This ${i} is delicious"
+done 
+
+```
+This script is written in Bash and is executed using the Bash interpreter located at `/usr/bin/env bash`. The `env` command is used to locate the interpreter in the system's `PATH`.
+
+The script declares an array called array and initializes it with four elements: `"Apple", "Orange", "Pineapple",` and `"Cherry"`.
+
+The script then uses a for loop to iterate over the elements of the array. The `for loop` is specified using the in keyword and the `${array[@]}` expression to specify the list of elements to iterate over.
+
+On each iteration of the loop, the script prints a message containing the current element of the array. The `${i}` variable is used to expand the value of the current element in the message.
+
+When the loop completes, the script will have printed four messages, one for each element of the array.
