@@ -46,3 +46,30 @@ The wc command counts the number of lines, words, and characters in a file or in
 When this script is run, it will create five text files and then output the number `5.`
 
 -----
+## Sample_Bashscript.sh
+**Code:**
+```bash
+#!/usr/bin/bash -xv
+#
+#<Eneter comments or Code Algorithm>
+
+#
+#
+
+# set strict mode . Causes shell to exit when command fails.
+set -e
+#Enables printing  of shell input lines as they are read
+set -v
+#Enables print of command traces before executing command
+set -x
+# set a variable
+variable="Test"
+
+echo "This script variable is L $variable"
+
+```
+This script is written in Bash, which is a Unix shell and command language. The first line specifies the interpreter that should be used to execute the script, in this case the Bash interpreter located at `/usr/bin/bash`. The `-xv` options passed to the interpreter enable command tracing and verbose output.
+
+The set command is used to enable strict mode and set various shell options. In this case, the `-e` option causes the shell to exit if any command returns a non-zero exit status, the `-v` option enables printing of the input lines as they are read, and the `-x` option enables printing of command traces before the command is executed.
+
+The script sets a variable called variable with the value `"Test"` and then prints a message containing the value of the variable.
