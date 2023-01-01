@@ -190,3 +190,27 @@ The script prompts the user to enter a number of loops and stores the input in a
 The script enters a while loop that will execute until the value of `COUNT` is greater than `LOOPS`. On each iteration of the loop, the script prints a message containing the current loop number and then increments the value of `COUNT by 1` using the `((COUNT++))` expression.
 
 When the value of `COUNT` becomes greater than `LOOPS`, the while loop will exit and the script will terminate.
+
+---
+
+### errors.sh
+**Code:**
+```bash
+#!/usr/bin/bash
+
+* Create Error
+ls -l /var/kudus
+
+* Write error to a file
+ls -l /var/kudus 2 > error.txt
+
+* Throw Error Away
+ls -l /var/kudus 3 >/dev/null
+```
+This script is written in Bash and is executed using the Bash interpreter located at `/usr/bin/bash`.
+
+The first command in the script attempts to list the contents of the `/var/kudus` directory, but this directory does not exist and the command will fail with an error message.
+
+The second command also attempts to list the contents of the `/var/kudus` directory, but this time the error message is redirected to a file called error.txt using the `2 >` redirection operator. The 2 specifies that the error output (also known as standard error or stderr) should be redirected, and the `>` operator specifies that the output should be written to a file.
+
+The third command also attempts to list the contents of the `/var/kudus` directory, but this time the error message is thrown away and not printed to the terminal or written to a file. This is done using the `3 >/dev/null` redirection operator, which redirects both the standard output (`stdout)` and standard error to the `/dev/null` device, which discards any input written to it.
