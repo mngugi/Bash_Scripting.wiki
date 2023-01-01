@@ -328,3 +328,22 @@ The first command in the script uses the echo command to print a list of strings
 The second command is similar to the first, but it also includes duplicate strings in the list. The output of the echo command is piped to the sort command as before, but the output of the sort command is then piped to the uniq command using the | operator. The uniq command filters out adjacent, duplicate lines from the input. The `-c` option tells `uniq` to `prefix` each output line with a count of the number of times the line occurred in the input.
 
 The third command in the script uses the ps command to list the processes running on the system. The -ef options tell ps to display the full command line for each process and all processes running on the system. The output of the ps command is piped to the grep command using the | operator. The grep command searches the input for lines containing the string "python" and prints the matching lines to the terminal.
+
+### sleep.sh
+**Code:**
+```bash
+#!/usr/bin/bash
+
+while true;
+	do echo "Draw will favor team g ...";
+	sleep 5;
+	done	
+```
+
+This script is written in Bash and is executed using the Bash interpreter located at `/usr/bin/bash.`
+
+The script enters an infinite loop using the while true construct. The loop will execute indefinitely unless it is interrupted.
+
+Inside the loop, the script uses the echo command to print a message to the terminal and then uses the sleep command to pause the script for `5` seconds. The sleep command takes a single argument specifying the number of seconds to pause.
+
+The loop will continue to execute, printing the message and sleeping for` 5` seconds on each iteration, until it is interrupted. To interrupt the loop, you can use the `CTRL-C `keyboard combination. This will cause the script to terminate.
