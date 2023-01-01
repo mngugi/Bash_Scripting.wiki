@@ -165,3 +165,30 @@ The script then uses a for loop to iterate over the elements of the array. The `
 On each iteration of the loop, the script prints a message containing the current element of the array. The `${i}` variable is used to expand the value of the current element in the message.
 
 When the loop completes, the script will have printed four messages, one for each element of the array.
+
+---
+
+## control_flow3.sh
+**Code:**
+```Bash
+#!/usr/bin/env bash
+
+echo "How many loop Do you want?"
+
+read LOOPS
+
+COUNT=1
+
+while [ $COUNT -le $LOOPS ]
+do
+    echo "Loop# $COUNT"
+    ((COUNT++))
+done  
+```
+This script is written in `Bash `and is executed using the Bash interpreter located at ``/usr/bin/env bash`. The `env` command is used to locate the interpreter in the system's `PATH`.
+
+The script prompts the user to enter a number of loops and stores the input in a variable called `LOOPS`. It then initializes a variable called `COUNT to 1`.
+
+The script enters a while loop that will execute until the value of `COUNT` is greater than `LOOPS`. On each iteration of the loop, the script prints a message containing the current loop number and then increments the value of `COUNT by 1` using the `((COUNT++))` expression.
+
+When the value of `COUNT` becomes greater than `LOOPS`, the while loop will exit and the script will terminate.
