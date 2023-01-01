@@ -33,8 +33,6 @@ touch one.txt\
 ```
 
 
-
-
 This script creates five text files and then counts the number of text files in the current directory.
 
 The `touch` command is used to create empty files. The script creates one file named `one.txt` and four files with names that contain spaces: `Fruits.txt, Meat.txt, Cereals.txt,` and `Vegatables.txt`.
@@ -46,7 +44,7 @@ The wc command counts the number of lines, words, and characters in a file or in
 When this script is run, it will create five text files and then output the number `5.`
 
 -----
-## Sample_Bashscript.sh
+###Sample_Bashscript.sh
 **Code:**
 ```bash
 #!/usr/bin/bash -xv
@@ -74,7 +72,7 @@ The set command is used to enable strict mode and set various shell options. In 
 The script sets a variable called variable with the value `"Test"` and then prints a message containing the value of the variable.
 
 ---
-## Shell_variable.sh
+###Shell_variable.sh
 **Code:**
 ```bash
 #!/bin/bash
@@ -88,7 +86,7 @@ The script then prints the value of the `FOOD` variable using the echo command. 
 
 ---
 
-## Truncate.sh
+###Truncate.sh
 **Code:**
 ```bash
 #!/usr/bin/env bash
@@ -114,7 +112,7 @@ After writing the line to the file, the script increments the value of `COUNT by
 
 ---
 
-## control_flow.sh
+###control_flow.sh
 **Code:**
 ```bash
 #!/bin/sh
@@ -144,7 +142,7 @@ The elif clause is used to specify additional conditions to test, and the else c
 
 ---
 
-## control_flow2.sh
+###control_flow2.sh
 **Code:**
 ```bash
 #!/usr/bin/env bash
@@ -168,7 +166,7 @@ When the loop completes, the script will have printed four messages, one for eac
 
 ---
 
-## control_flow3.sh
+###control_flow3.sh
 **Code:**
 ```Bash
 #!/usr/bin/env bash
