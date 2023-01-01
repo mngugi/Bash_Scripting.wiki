@@ -71,8 +71,8 @@ echo "This script variable is L $variable"
 This script is written in Bash, which is a Unix shell and command language. The first line specifies the interpreter that should be used to execute the script, in this case the Bash interpreter located at `/usr/bin/bash`. The `-xv` options passed to the interpreter enable command tracing and verbose output.
 
 The set command is used to enable strict mode and set various shell options. In this case, the `-e` option causes the shell to exit if any command returns a non-zero exit status, the `-v` option enables printing of the input lines as they are read, and the `-x` option enables printing of command traces before the command is executed.
-
 The script sets a variable called variable with the value `"Test"` and then prints a message containing the value of the variable.
+
 ---
 ## Shell_variable.sh
 **Code:**
@@ -85,6 +85,7 @@ echo $FOOD
 This script is written in Bash and is executed using the Bash interpreter located at `/bin/bash`. The script exports a variable called `FOOD` and assigns it the value `"Apple"`. The export command makes the FOOD variable available to child processes of the script.
 
 The script then prints the value of the `FOOD` variable using the echo command. The $ symbol is used to expand the value of the FOOD variable in the command. The output of the script will be the string `"Apple"`.
+
 ---
 
 
