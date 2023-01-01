@@ -243,6 +243,48 @@ The script prompts the user to enter a number of lines and stores the input in a
 
 The script then initializes a variable called `COUNT to 1`. It enters a while loop that will execute until the value of `COUNT` is greater than `LINES`. On each iteration of the loop, the script generates a random number between `0` and `2` using the `$[$RANDOM % 3]` expression, which uses the `$RANDOM` special variable and the `%` operator to perform modulo 3 division. The value of rand will be a random integer between `0` and `2`.
 
-The script then writes a line to a file called filter_file.txt. The line consists of the value of COUNT followed by the element of array at the index specified by rand. The `>> `operator is used to append the output to the filter_file.txt file.
+The script then writes a line to a file called filter_file.txt. The line consists of the value of `COUNT` followed by the element of array at the index specified by rand. The `>> `operator is used to append the output to the filter_file.txt file.
 
 After writing the line to the file, the script increments the value of `COUNT by 1` using the `((COUNT++))` expression. When the value of `COUNT` becomes greater than `LINES`, the while loop will exit and the script will terminate.
+
+---
+
+### function.sh
+**Code:**
+```bash
+!#/usr/bin/env bash
+recall() {
+    echo "First call : $1"
+    echo "First call : $2"
+}
+
+recall 1 2
+
+recall 100 1000000
+
+add() {
+    x= $1
+    y= $2
+    z= $((x + y))
+    echo $z
+
+}
+
+add 102 205
+output=$(add 102 205)
+echo  output
+
+
+add $output $output
+```
+This script is written in Bash and is executed using the Bash interpreter located at `/usr/bin/env bash`. The `env` command is used to locate the interpreter in the system's `PATH`.
+
+The script defines a function called recall that takes two arguments. The function prints the values of the arguments to the terminal using the echo command.
+
+The script then calls the recall function twice with different argument values. The first call passes the arguments `1` and `2`, and the second call passes the arguments `100` and `1000000`.
+
+The script then defines another function called add that takes two arguments and returns the sum of the arguments. The function assigns the values of the arguments to variables `x `and` y`, and then calculates the sum of `x` and `y` and stores it in a variable called z. The function prints the value of `z` to the terminal using the echo command.
+
+The script then calls the add function twice, passing different argument values each time. The first call passes the arguments `102` and `205`, and the second call passes the output of the first call as the arguments.
+
+The output of the add function is captured using command substitution and stored in a variable called output. The script then prints the value of output to the terminal using the echo command.
