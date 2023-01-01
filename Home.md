@@ -88,4 +88,25 @@ The script then prints the value of the `FOOD` variable using the echo command. 
 
 ---
 
+**Code:**
+```bash
+#!/usr/bin/env bash
 
+echo "Print lines in the text file"
+read LINES
+
+COUNT=1
+while [ $COUNT -le $LINES ]
+do 
+
+    echo "$COUNT $RANDOM" >> file.txt
+    {{COUNT++}}
+done   
+```
+This script is written in Bash and is executed using the Bash interpreter located at` /usr/bin/env bash`. The env command is used to locate the interpreter in the system's PATH.
+
+The script prompts the user to enter a number of lines and stores the input in a variable called `LINES`. It then initializes a variable called `COUNT to 1`.
+
+The script enters a loop that will execute until the value of COUNT is greater than `LINES`. On each iteration of the loop, the script writes a line to a file called `file.txt`. The line consists of the value of `COUNT` followed by a random number generated using the RANDOM special variable. The `>> operator` is used to append the output to the file.txt file.
+
+After writing the line to the file, the script increments the value of `COUNT by 1` using the `((COUNT++))` expression. When the value of `COUNT` becomes greater than `LINES`, the loop will exit and the script will terminate.
