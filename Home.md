@@ -214,3 +214,35 @@ The first command in the script attempts to list the contents of the `/var/kudus
 The second command also attempts to list the contents of the `/var/kudus` directory, but this time the error message is redirected to a file called error.txt using the `2 >` redirection operator. The 2 specifies that the error output (also known as standard error or stderr) should be redirected, and the `>` operator specifies that the output should be written to a file.
 
 The third command also attempts to list the contents of the `/var/kudus` directory, but this time the error message is thrown away and not printed to the terminal or written to a file. This is done using the `3 >/dev/null` redirection operator, which redirects both the standard output (`stdout)` and standard error to the `/dev/null` device, which discards any input written to it.
+
+---
+filtering.sh
+Code:
+```bash
+#!/usr/bin/env bash
+
+echo "Print lines in the text file"
+read LINES
+
+declare -a array=("Football" "Baseball" "Basketball")
+
+COUNT=1
+while [ $COUNT -le $LINES ]
+do 
+    rand=$[$RANDOM % 3]
+    
+
+    echo "$COUNT ${array[$rand]}" >> filter_file.txt
+    {{COUNT++}}
+done
+
+```
+This script is written in Bash and is executed using the Bash interpreter located at` /usr/bin/env bash.` The `env` command is used to locate the interpreter in the system's `PATH`.
+
+The script prompts the user to enter a number of lines and stores the input in a variable called LINES. It then declares an array called array and initializes it with three elements: `"Football", "Baseball",` and `"Basketball".`
+
+The script then initializes a variable called `COUNT to 1`. It enters a while loop that will execute until the value of `COUNT` is greater than `LINES`. On each iteration of the loop, the script generates a random number between `0` and `2` using the `$[$RANDOM % 3]` expression, which uses the `$RANDOM` special variable and the `%` operator to perform modulo 3 division. The value of rand will be a random integer between `0` and `2`.
+
+The script then writes a line to a file called filter_file.txt. The line consists of the value of COUNT followed by the element of array at the index specified by rand. The `>> `operator is used to append the output to the filter_file.txt file.
+
+After writing the line to the file, the script increments the value of `COUNT by 1` using the `((COUNT++))` expression. When the value of `COUNT` becomes greater than `LINES`, the while loop will exit and the script will terminate.
