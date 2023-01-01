@@ -309,3 +309,22 @@ The script then defines a variable called `FPATH` and assigns it the value of th
 The script then prints a message and the value of `FPATH` to the terminal using the `echo` command.
 
 Note that `FPATH` is not being expanded to the absolute path of `FILENAME`. Instead, it is being assigned the string 'readlink -f $FILENAME' as its value. To expand `FPATH` to the absolute path of `FILENAME`, you should use the following assignment: ``FPATH=$(readlink -f "$FILENAME").`` The `$()` operator is used to run the command inside the parentheses and capture its output.
+
+---
+standard_out.sh
+Code:
+```bash
+#!/bin/bash
+
+echo -e "Adidas\nNike\nPuma\nNew Balance\nUnder Armor" | sort
+echo -e "Adidas\nNike\nPuma\nNew Balance\nUnder Armor\nAdidas\nNike\nPuma\nNew Balance\nUnder Armor" | sort | uniq -c
+ps -ef | grep python 
+
+```
+This script is written in Bash and is executed using the Bash interpreter located at `/bin/bash.`
+
+The first command in the script uses the echo command to print a list of strings separated by newline characters `(\n)`. The -e option is used to enable interpretation of the `\n` escape sequence. The output of the echo command is piped to the sort command using the | operator. The sort command sorts the input lines lexicographically and prints the sorted output to the terminal.
+
+The second command is similar to the first, but it also includes duplicate strings in the list. The output of the echo command is piped to the sort command as before, but the output of the sort command is then piped to the uniq command using the | operator. The uniq command filters out adjacent, duplicate lines from the input. The `-c` option tells `uniq` to `prefix` each output line with a count of the number of times the line occurred in the input.
+
+The third command in the script uses the ps command to list the processes running on the system. The -ef options tell ps to display the full command line for each process and all processes running on the system. The output of the ps command is piped to the grep command using the | operator. The grep command searches the input for lines containing the string "python" and prints the matching lines to the terminal.
